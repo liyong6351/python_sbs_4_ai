@@ -35,3 +35,12 @@ Python的标准数据类型有：
 按照Python3的六个标准数据类型中:
 - 不可变数据(3个): Number, String, Tuple
 - 可变数据(5个): List, Set, Dictionary, Bytearray, Memoryview
+
+### 4.1 Number
+
+Python 3 支持 int（整型）、float（浮点型）、bool（布尔型）、complex（复数）
+
+### 4.2 String 字符串
+
+- Python 中的字符串 str 用单引号(' ')或双引号 (" ") 括起来，同时使用反斜杠 (\) 转义特殊字符。
+- 如果你不想让反斜杠发生转义，可以在字符串前面添加一个 r，表示原始字符串，也可以使用repr()函数表示
